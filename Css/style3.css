@@ -1,0 +1,21 @@
+.btn-cart {
+  display: inline-block;
+  padding: 15px 25px;
+  background-color: #f2c500;
+  border: 1px solid #b38f00;
+  border-radius: 4px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+}
+
+.icon {
+  font-size: 32px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+.text {
+  vertical-align: middle;
+}

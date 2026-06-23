@@ -1,0 +1,40 @@
+.row {
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.product {
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  line-height: 150px;
+  text-align: center;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  margin-right: 15px;
+}
+
+.green {
+  background-color: #2ecc71;
+}
+
+.purple {
+  background-color: #9b59b6;
+}
+
+/* Hàng 1 */
+.remove {
+  display: none;
+}
+
+/* Hàng 2 */
+.hide {
+  visibility: hidden;
+}
